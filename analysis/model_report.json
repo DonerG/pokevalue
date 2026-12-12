@@ -1,59 +1,59 @@
 {
- "trainedAt": "2026-12-11T02:41:16.739365+00:00",
+ "trainedAt": "2026-12-12T02:32:44.810887+00:00",
  "target": "trend",
  "nRows": 19255,
  "nDisplayedRows": 4379,
  "displayedSetWeight": 1.0,
  "trainingOnlyWeight": 0.2,
- "alpha": 5.62,
+ "alpha": 3.16,
  "pokemonTierExponent": {
   "bulk": 1.0,
-  "mid": 1.426,
-  "chase": 1.9782
+  "mid": 1.2589,
+  "chase": 1.7927
  },
- "displayedMedianAPE": 0.26433907771030185,
- "displayedWithin20": 0.38821648778259876,
- "displayedTestR2": 0.9469334356565082,
+ "displayedMedianAPE": 0.2664851453122773,
+ "displayedWithin20": 0.3857044987440055,
+ "displayedTestR2": 0.9475248550311798,
  "byPriceBand": {
   "0-0.3": {
    "n": 2717,
-   "medianAPE": 0.24351034942572927,
-   "within20": 0.4217887375782113
+   "medianAPE": 0.2446802370250737,
+   "within20": 0.4133235185866765
   },
   "0.3-3": {
    "n": 756,
-   "medianAPE": 0.28882635935441014,
-   "within20": 0.37037037037037035
+   "medianAPE": 0.29020560853844857,
+   "within20": 0.36507936507936506
   },
   "3-30": {
    "n": 757,
-   "medianAPE": 0.30952910108409737,
-   "within20": 0.32100396301188905
+   "medianAPE": 0.305390258297897,
+   "within20": 0.3394980184940555
   },
   "30+": {
    "n": 149,
-   "medianAPE": 0.40958291359024324,
-   "within20": 0.2080536912751678
+   "medianAPE": 0.4161465014022,
+   "within20": 0.2214765100671141
   }
  },
  "perVariant": {
   "broad": {
-   "medianAPE": 0.3144982820149155,
-   "within20": 0.3345512674126513,
+   "medianAPE": 0.3148005714069305,
+   "within20": 0.33409454213290707,
    "alpha": 3.16
   },
   "standard": {
-   "medianAPE": 0.2661856874599783,
+   "medianAPE": 0.2660418841903643,
    "within20": 0.3845626855446449,
-   "alpha": 5.62
+   "alpha": 3.16
   },
   "local": {
-   "medianAPE": 0.2500225667238758,
-   "within20": 0.4048869604932633,
+   "medianAPE": 0.25220068109587507,
+   "within20": 0.40237497145467,
    "alpha": 5.62
   }
  },
- "verdictAgreement": 0.6878282712948162,
+ "verdictAgreement": 0.6681890842658141,
  "categoryCardinality": {
   "pokemon": 1026,
   "rarity": 35,
