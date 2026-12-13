@@ -1,5 +1,5 @@
 {
- "trainedAt": "2026-12-12T02:32:44.810887+00:00",
+ "trainedAt": "2026-12-13T01:14:15.339941+00:00",
  "target": "trend",
  "nRows": 19255,
  "nDisplayedRows": 4379,
@@ -8,52 +8,52 @@
  "alpha": 3.16,
  "pokemonTierExponent": {
   "bulk": 1.0,
-  "mid": 1.2589,
-  "chase": 1.7927
+  "mid": 1.2503,
+  "chase": 1.7935
  },
- "displayedMedianAPE": 0.2664851453122773,
- "displayedWithin20": 0.3857044987440055,
- "displayedTestR2": 0.9475248550311798,
+ "displayedMedianAPE": 0.2599395696640683,
+ "displayedWithin20": 0.3909568394610642,
+ "displayedTestR2": 0.9481083699056757,
  "byPriceBand": {
   "0-0.3": {
-   "n": 2717,
-   "medianAPE": 0.2446802370250737,
-   "within20": 0.4133235185866765
+   "n": 2720,
+   "medianAPE": 0.2422945769804633,
+   "within20": 0.42058823529411765
   },
   "0.3-3": {
-   "n": 756,
-   "medianAPE": 0.29020560853844857,
-   "within20": 0.36507936507936506
+   "n": 749,
+   "medianAPE": 0.27224373225709847,
+   "within20": 0.37917222963951935
   },
   "3-30": {
-   "n": 757,
-   "medianAPE": 0.305390258297897,
-   "within20": 0.3394980184940555
+   "n": 760,
+   "medianAPE": 0.2974078868151433,
+   "within20": 0.32894736842105265
   },
   "30+": {
-   "n": 149,
-   "medianAPE": 0.4161465014022,
-   "within20": 0.2214765100671141
+   "n": 150,
+   "medianAPE": 0.4344171459095412,
+   "within20": 0.22666666666666666
   }
  },
  "perVariant": {
   "broad": {
-   "medianAPE": 0.3148005714069305,
-   "within20": 0.33409454213290707,
-   "alpha": 3.16
+   "medianAPE": 0.31118677410832823,
+   "within20": 0.3384334322904773,
+   "alpha": 1.78
   },
   "standard": {
-   "medianAPE": 0.2660418841903643,
-   "within20": 0.3845626855446449,
+   "medianAPE": 0.25841099023272224,
+   "within20": 0.3884448504224709,
    "alpha": 3.16
   },
   "local": {
-   "medianAPE": 0.25220068109587507,
-   "within20": 0.40237497145467,
-   "alpha": 5.62
+   "medianAPE": 0.25194514001621293,
+   "within20": 0.4115094770495547,
+   "alpha": 3.16
   }
  },
- "verdictAgreement": 0.6681890842658141,
+ "verdictAgreement": 0.6608814797899064,
  "categoryCardinality": {
   "pokemon": 1026,
   "rarity": 35,
