@@ -2,32 +2,32 @@
  "model": {
   "cards": 4379,
   "cardsTotal": 19255,
-  "testR2": 0.9478831114358864,
-  "medianError": 0.26024033457310025,
-  "within20": 0.3870746745832382,
+  "testR2": 0.9474983268456489,
+  "medianError": 0.2640057375586429,
+  "within20": 0.39164192738068054,
   "byPriceBand": {
    "0-0.3": {
-    "n": 2719,
-    "medianAPE": 0.2437443163637188,
-    "within20": 0.41485840382493566
+    "n": 2717,
+    "medianAPE": 0.2430354645897484,
+    "within20": 0.4199484725800515
    },
    "0.3-3": {
-    "n": 743,
-    "medianAPE": 0.2683583554233511,
-    "within20": 0.39300134589502017
+    "n": 748,
+    "medianAPE": 0.26872186447121826,
+    "within20": 0.3890374331550802
    },
    "3-30": {
-    "n": 770,
-    "medianAPE": 0.31132513665483796,
-    "within20": 0.3116883116883117
+    "n": 765,
+    "medianAPE": 0.30764163513456766,
+    "within20": 0.3254901960784314
    },
    "30+": {
-    "n": 147,
-    "medianAPE": 0.42528228092206194,
-    "within20": 0.23809523809523808
+    "n": 149,
+    "medianAPE": 0.44147261069015004,
+    "within20": 0.22818791946308725
    }
   },
-  "anchor": 0.7002,
+  "anchor": 0.6991,
   "categories": {
    "pokemon": 1026,
    "rarity": 35,
@@ -44,235 +44,235 @@
  "topPokemon": [
   {
    "label": "Gengar",
-   "factor": 5.141,
+   "factor": 5.1259,
    "n": 46
   },
   {
    "label": "Umbreon",
-   "factor": 4.3733,
+   "factor": 4.3662,
    "n": 41
   },
   {
    "label": "Charizard",
-   "factor": 4.1267,
+   "factor": 4.1467,
    "n": 88
   },
   {
    "label": "Pikachu",
-   "factor": 4.1205,
+   "factor": 4.0991,
    "n": 128
   },
   {
    "label": "Rayquaza",
-   "factor": 3.479,
+   "factor": 3.4682,
    "n": 44
   },
   {
    "label": "Mew",
-   "factor": 3.3635,
+   "factor": 3.3603,
    "n": 35
   },
   {
    "label": "Lugia",
-   "factor": 3.1246,
+   "factor": 3.1259,
    "n": 32
   },
   {
    "label": "Ditto",
-   "factor": 2.5693,
+   "factor": 2.5506,
    "n": 31
   },
   {
    "label": "Snorlax",
-   "factor": 2.5283,
+   "factor": 2.5275,
    "n": 50
   },
   {
-   "label": "Psyduck",
-   "factor": 2.4885,
-   "n": 37
-  },
-  {
    "label": "Squirtle",
-   "factor": 2.461,
+   "factor": 2.5105,
    "n": 30
   },
   {
+   "label": "Psyduck",
+   "factor": 2.4858,
+   "n": 37
+  },
+  {
    "label": "Arceus",
-   "factor": 2.4522,
+   "factor": 2.4561,
    "n": 22
   }
  ],
  "rarities": [
   {
    "label": "Special illustration rare",
-   "factor": 25.329,
+   "factor": 25.277,
    "n": 222
   },
   {
    "label": "Illustration rare",
-   "factor": 17.0468,
+   "factor": 17.142,
    "n": 491
   },
   {
    "label": "Shiny rare",
-   "factor": 10.3795,
+   "factor": 10.4655,
    "n": 224
   },
   {
    "label": "Hyper rare",
-   "factor": 10.0614,
+   "factor": 10.0157,
    "n": 69
   },
   {
    "label": "Ultra Rare",
-   "factor": 7.0791,
+   "factor": 7.0835,
    "n": 1389
   },
   {
    "label": "ACE SPEC Rare",
-   "factor": 3.6097,
+   "factor": 3.5457,
    "n": 33
   },
   {
    "label": "Double rare",
-   "factor": 2.0687,
+   "factor": 2.0849,
    "n": 317
   },
   {
    "label": "Rare",
-   "factor": 1.393,
+   "factor": 1.4046,
    "n": 3805
   },
   {
    "label": "Uncommon",
-   "factor": 0.3896,
+   "factor": 0.3881,
    "n": 4745
   },
   {
    "label": "Common",
-   "factor": 0.2763,
+   "factor": 0.2753,
    "n": 5347
   }
  ],
  "topIllustrators": [
   {
    "label": "Hironobu Yoshida",
-   "factor": 2.0775,
+   "factor": 2.0721,
    "n": 30
   },
   {
    "label": "Asako Ito",
-   "factor": 2.0137,
+   "factor": 1.9934,
    "n": 36
   },
   {
    "label": "Tomokazu Komiya",
-   "factor": 1.7323,
+   "factor": 1.7167,
    "n": 247
   },
   {
    "label": "Shinji Kanda",
-   "factor": 1.6541,
+   "factor": 1.6544,
    "n": 28
   },
   {
    "label": "Yuka Morii",
-   "factor": 1.5333,
+   "factor": 1.5394,
    "n": 207
   },
   {
    "label": "Hikaru Koike",
-   "factor": 1.5185,
+   "factor": 1.5202,
    "n": 47
   },
   {
    "label": "Atsushi Furusawa",
-   "factor": 1.3772,
+   "factor": 1.3988,
    "n": 50
   },
   {
+   "label": "Studio Bora Inc.",
+   "factor": 1.2873,
+   "n": 115
+  },
+  {
    "label": "Unknown",
-   "factor": 1.2707,
+   "factor": 1.2794,
    "n": 389
   },
   {
    "label": "Megumi Mizutani",
-   "factor": 1.2652,
+   "factor": 1.259,
    "n": 119
   },
   {
-   "label": "Studio Bora Inc.",
-   "factor": 1.2557,
-   "n": 115
+   "label": "Shin-ichi Yoshida",
+   "factor": 1.2226,
+   "n": 53
   },
   {
    "label": "NC Empire",
-   "factor": 1.2406,
+   "factor": 1.2134,
    "n": 39
-  },
-  {
-   "label": "Shin-ichi Yoshida",
-   "factor": 1.231,
-   "n": 53
   }
  ],
  "cardTypes": [
   {
    "label": "EX",
-   "factor": 2.1177,
+   "factor": 2.1239,
    "n": 916
   },
   {
    "label": "Mega EX",
-   "factor": 1.3961,
+   "factor": 1.4055,
    "n": 128
   },
   {
    "label": "Tera ex",
-   "factor": 0.8827,
+   "factor": 0.8848,
    "n": 134
   }
  ],
  "rarityAcrossEras": [
   {
    "label": "1999",
-   "factor": 3.4578,
+   "factor": 3.4356,
    "n": 93
   },
   {
    "label": "2003",
-   "factor": 2.6067,
+   "factor": 2.5949,
    "n": 259
   },
   {
    "label": "2007",
-   "factor": 1.3178,
+   "factor": 1.3112,
    "n": 122
   },
   {
    "label": "2011",
-   "factor": 1.0092,
+   "factor": 1.0049,
    "n": 114
   },
   {
    "label": "2015",
-   "factor": 1.0901,
+   "factor": 1.0849,
    "n": 133
   },
   {
    "label": "2019",
-   "factor": 0.8151,
+   "factor": 0.8107,
    "n": 250
   },
   {
    "label": "2023",
-   "factor": 0.3754,
+   "factor": 0.3805,
    "n": 163
   },
   {
    "label": "2026",
-   "factor": 0.2481,
+   "factor": 0.2562,
    "n": 58
   }
  ]
