@@ -1,5 +1,5 @@
 {
- "trainedAt": "2026-12-31T17:16:32.318378+00:00",
+ "trainedAt": "2027-01-01T17:30:36.324488+00:00",
  "target": "trend",
  "nRows": 19255,
  "nDisplayedRows": 4379,
@@ -8,52 +8,52 @@
  "alpha": 5.62,
  "pokemonTierExponent": {
   "bulk": 1.0,
-  "mid": 1.4548,
-  "chase": 2.004
+  "mid": 1.4594,
+  "chase": 2.0329
  },
- "displayedMedianAPE": 0.26887045840900053,
- "displayedWithin20": 0.3934688284996575,
- "displayedTestR2": 0.9469958834092691,
+ "displayedMedianAPE": 0.2703979504535613,
+ "displayedWithin20": 0.37794016898835353,
+ "displayedTestR2": 0.9465879909839205,
  "byPriceBand": {
   "0-0.3": {
-   "n": 2723,
-   "medianAPE": 0.2480446817603352,
-   "within20": 0.421226588321704
+   "n": 2724,
+   "medianAPE": 0.2522864684161944,
+   "within20": 0.39720998531571217
   },
   "0.3-3": {
    "n": 737,
-   "medianAPE": 0.28286492977439615,
-   "within20": 0.37991858887381275
+   "medianAPE": 0.27578575811813033,
+   "within20": 0.39348710990502034
   },
   "3-30": {
-   "n": 769,
-   "medianAPE": 0.3180460407459501,
-   "within20": 0.3342002600780234
+   "n": 766,
+   "medianAPE": 0.31842797450574906,
+   "within20": 0.3263707571801567
   },
   "30+": {
-   "n": 150,
-   "medianAPE": 0.45969522003418595,
-   "within20": 0.26
+   "n": 152,
+   "medianAPE": 0.46461470223336,
+   "within20": 0.21710526315789475
   }
  },
  "perVariant": {
   "broad": {
-   "medianAPE": 0.319482400447176,
-   "within20": 0.32633021237725507,
+   "medianAPE": 0.3242749797304182,
+   "within20": 0.3192509705412195,
    "alpha": 1.78
   },
   "standard": {
-   "medianAPE": 0.2677790274234388,
-   "within20": 0.39072847682119205,
+   "medianAPE": 0.27272563537714595,
+   "within20": 0.3790819821877141,
    "alpha": 5.62
   },
   "local": {
-   "medianAPE": 0.25647880374923654,
-   "within20": 0.406257136332496,
+   "medianAPE": 0.2582778538816455,
+   "within20": 0.39712263073761134,
    "alpha": 3.16
   }
  },
- "verdictAgreement": 0.646494633477963,
+ "verdictAgreement": 0.6410139301210322,
  "categoryCardinality": {
   "pokemon": 1026,
   "rarity": 35,
